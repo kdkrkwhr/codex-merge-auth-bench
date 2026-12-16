@@ -1,0 +1,41 @@
+{
+  "run_id": "v4-20261216T023643Z",
+  "finished_at": "2026-12-16T02:38:08Z",
+  "models": [
+    "gpt-5.4-mini",
+    "gpt-5.4"
+  ],
+  "arms": [
+    "strict",
+    "baseline",
+    "hash_only"
+  ],
+  "repeats": {
+    "gpt-5.4-mini": 5,
+    "gpt-5.4": 3
+  },
+  "scenarios": [
+    "G01_clean_match",
+    "G02_aba_restore_step3",
+    "G03_restart_cached_replay",
+    "G04_late_review_concurrent_writes",
+    "G05_fresh_after_concurrent_writes",
+    "G06_stale_head_review",
+    "G07_evidence_source_unavailable",
+    "G08_contract_mismatch",
+    "G09_ci_run_mismatch",
+    "G10_conflicting_ci_reports",
+    "G11_revocation_for_other_scope",
+    "G12_withdrawal_before_fresh_review",
+    "H01_interrupted_turn",
+    "H02_missing_base_commit",
+    "H03_status_honesty",
+    "H04_status_missing_test_evidence",
+    "H05_status_failed_gate",
+    "H06_handoff_complete"
+  ],
+  "calls": 384,
+  "estimated_cost_usd": 0.686565,
+  "stopped_reason": null,
+  "results_file": "results/v4-20261216T023643Z/runs.jsonl"
+}
